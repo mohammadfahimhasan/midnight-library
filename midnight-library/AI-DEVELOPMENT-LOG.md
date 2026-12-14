@@ -1,6 +1,7 @@
 # AI-Assisted Development Log — CSE-2340 MP5–MP6
 
-**Student name / ID:** `<fill in>`
+Name:Mohammad Fahim Hasan
+id:C253005(3AM)
 
 ## 1. Task understanding
 Extend my earlier Secure Login Portal / Midnight Library project into a Campus Workspace: a React SPA (Vite + React Router + ShadCN/ui) with a landing page, login/registration, a protected dashboard and a protected notes page (MP5), then connect it to Firebase so that only email-verified `@ac.bd` users can sign in and manage their own notes in a single Firestore collection called `notes` (MP6).
