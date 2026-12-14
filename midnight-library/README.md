@@ -2,8 +2,8 @@
 
 A React single-page application where students sign in with a **verified institutional email (@ac.bd)** and keep **private notes** stored in Firebase Firestore. It extends the earlier Secure Login Portal / Midnight Library project (the Library, Book Details and Reading pages are kept).
 
-- **GitHub repository:** `<paste your repository URL here>`
-- **Live application:** `<paste your deployed URL here>`
+- **GitHub repository:** `https://github.com/mohammadfahimhasan/midnight-library`
+- **Live application:** `https://midnight-library-silk.vercel.app`
 
 ## Features
 - React + Vite SPA with React Router: `/` (Home), `/login`, `/register`, `/dashboard`, `/notes`, `*` (Not found). Extra pages kept from the earlier project: `/library`, `/book/:id`, `/read/:id`, `/profile`.
